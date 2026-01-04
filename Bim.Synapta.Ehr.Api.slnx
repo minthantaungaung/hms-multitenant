@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Aspire/">
+    <Project Path="Bim.Synapta.Ehr.Api.AppHost/Bim.Synapta.Ehr.Api.AppHost.csproj" />
+    <Project Path="Bim.Synapta.Ehr.Api.ServiceDefaults/Bim.Synapta.Ehr.Api.ServiceDefaults.csproj" />
+  </Folder>
+  <Project Path="Bim.Synapta.Ehr.Api/Bim.Synapta.Ehr.Api.csproj" />
+  <Project Path="Bim.Synapta.Ehr.Application/Bim.Synapta.Ehr.Application.csproj" />
+  <Project Path="Bim.Synapta.Ehr.Contracts/Bim.Synapta.Ehr.Contracts.csproj" Id="432b1045-a948-4690-b26b-019b390a04dc" />
+  <Project Path="Bim.Synapta.Ehr.Domain/Bim.Synapta.Ehr.Domain.csproj" />
+  <Project Path="Bim.Synapta.Ehr.Infrastructure/Bim.Synapta.Ehr.Infrastructure.csproj" />
+</Solution>

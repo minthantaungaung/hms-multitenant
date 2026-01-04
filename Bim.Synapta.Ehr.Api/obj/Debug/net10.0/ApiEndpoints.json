@@ -1,0 +1,185 @@
+[
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.TenantController",
+    "Method": "GetTenantById",
+    "RelativePath": "api/Tenant/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.TenantController",
+    "Method": "GetAllTenants",
+    "RelativePath": "api/Tenant/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.TenantController",
+    "Method": "CreateTenant",
+    "RelativePath": "api/Tenant/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Bim.Synapta.Ehr.Contracts.DTOs.Tenants.CreateTenantDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.TenantController",
+    "Method": "ProvisionTenants",
+    "RelativePath": "api/Tenant/provision",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.BaseApiController\u006010[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Domain.Entities.Users.UserMaster, Bim.Synapta.Ehr.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List\u00601[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+    "Method": "Get_mediator",
+    "RelativePath": "api/UserMaster",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "MediatR.IMediator",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.BaseApiController\u006010[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Domain.Entities.Users.UserMaster, Bim.Synapta.Ehr.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List\u00601[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+    "Method": "GetById",
+    "RelativePath": "api/UserMaster/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.BaseApiController\u006010[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Domain.Entities.Users.UserMaster, Bim.Synapta.Ehr.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List\u00601[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+    "Method": "GetAll",
+    "RelativePath": "api/UserMaster/all",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.BaseApiController\u006010[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Domain.Entities.Users.UserMaster, Bim.Synapta.Ehr.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List\u00601[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+    "Method": "Create",
+    "RelativePath": "api/UserMaster/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.BaseApiController\u006010[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Domain.Entities.Users.UserMaster, Bim.Synapta.Ehr.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List\u00601[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+    "Method": "Delete",
+    "RelativePath": "api/UserMaster/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.BaseApiController\u006010[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Domain.Entities.Users.UserMaster, Bim.Synapta.Ehr.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List\u00601[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+    "Method": "GetFiltered",
+    "RelativePath": "api/UserMaster/filtered-list",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "query",
+        "Type": "Microsoft.AspNetCore.Http.IQueryCollection",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.BaseApiController\u006010[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.CreateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.DeleteUserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Guid, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[Bim.Synapta.Ehr.Domain.Entities.Users.UserMaster, Bim.Synapta.Ehr.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.Boolean, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List\u00601[[Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UserMasterDTO, Bim.Synapta.Ehr.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Object, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+    "Method": "Update",
+    "RelativePath": "api/UserMaster/update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Bim.Synapta.Ehr.Contracts.DTOs.UserMaster.UpdateUserMasterDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Bim.Synapta.Ehr.Api.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Bim.Synapta.Ehr.Api.Controllers.WeatherForecast, Bim.Synapta.Ehr.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

@@ -1,0 +1,427 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\emr\\tenantdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|solutionrelative:bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\emr\\tenantdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\master\\backgroundservices\\tenantprovisioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|solutionrelative:bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\master\\backgroundservices\\tenantprovisioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\tenantservice\\handlers\\commands\\tenantcommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\tenantservice\\handlers\\commands\\tenantcommandhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\controllers\\tenant\\tenantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|solutionrelative:bim.synapta.ehr.api\\controllers\\tenant\\tenantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\interfaces\\itenantprovisioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\interfaces\\itenantprovisioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\utilities\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|solutionrelative:bim.synapta.ehr.api\\utilities\\extensions\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|solutionrelative:bim.synapta.ehr.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{432B1045-A948-4690-B26B-019B390A04DC}|Bim.Synapta.Ehr.Contracts\\Bim.Synapta.Ehr.Contracts.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.contracts\\constants\\enums\\allenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{432B1045-A948-4690-B26B-019B390A04DC}|Bim.Synapta.Ehr.Contracts\\Bim.Synapta.Ehr.Contracts.csproj|solutionrelative:bim.synapta.ehr.contracts\\constants\\enums\\allenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\tenantservice\\commands\\provisiontenantscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\tenantservice\\commands\\provisiontenantscommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\master\\masterdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|solutionrelative:bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\master\\masterdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.infrastructure\\services\\tenantservice\\tenantprovisioningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|solutionrelative:bim.synapta.ehr.infrastructure\\services\\tenantservice\\tenantprovisioningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|solutionrelative:bim.synapta.ehr.api\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A32CB0C9-EE27-B379-471F-D3209E60BE1A}|Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api.csproj|solutionrelative:bim.synapta.ehr.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.infrastructure\\services\\tenantservice\\tenantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|solutionrelative:bim.synapta.ehr.infrastructure\\services\\tenantservice\\tenantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|solutionrelative:bim.synapta.ehr.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\master\\backgroundservices\\tenantprovisioningbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EC288BB-4FF2-4EB0-1BD1-DFC9A64F634C}|Bim.Synapta.Ehr.Infrastructure\\Bim.Synapta.Ehr.Infrastructure.csproj|solutionrelative:bim.synapta.ehr.infrastructure\\persistence\\configurations\\dbcontexts\\master\\backgroundservices\\tenantprovisioningbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\users\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\users\\commands\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\users\\commands\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\users\\commands\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\users\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\users\\commands\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\tenantservice\\commands\\createtenantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\tenantservice\\commands\\createtenantcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\tenantservice\\handlers\\queries\\tenantqueryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\tenantservice\\handlers\\queries\\tenantqueryhandlers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\tenantservice\\queries\\getalltenantsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\tenantservice\\queries\\getalltenantsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|d:\\work\\bim\\projects\\synapta\\bim.synapta.ehr.api\\bim.synapta.ehr.api\\bim.synapta.ehr.application\\features\\tenantservice\\queries\\gettenantbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{689DCFAD-F33F-4023-5379-0238B95108A6}|Bim.Synapta.Ehr.Application\\Bim.Synapta.Ehr.Application.csproj|solutionrelative:bim.synapta.ehr.application\\features\\tenantservice\\queries\\gettenantbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:50:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{90243340-bd7a-11d0-93ef-00a0c90f2734}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TenantCommandHandlers.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Commands\\TenantCommandHandlers.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Commands\\TenantCommandHandlers.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Commands\\TenantCommandHandlers.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Commands\\TenantCommandHandlers.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAuwDAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T05:08:35.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TenantController.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Controllers\\Tenant\\TenantController.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Api\\Controllers\\Tenant\\TenantController.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Controllers\\Tenant\\TenantController.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Api\\Controllers\\Tenant\\TenantController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:51:26.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITenantProvisioner.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Interfaces\\ITenantProvisioner.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Interfaces\\ITenantProvisioner.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Interfaces\\ITenantProvisioner.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Interfaces\\ITenantProvisioner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:18:38.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TenantProvisioner.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioner.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioner.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioner.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioner.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAwwE8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:55:28.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TenantDbContextFactory.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Emr\\TenantDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Emr\\TenantDbContextFactory.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Emr\\TenantDbContextFactory.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Emr\\TenantDbContextFactory.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:50:51.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Utilities\\Extensions\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Api\\Utilities\\Extensions\\ServiceExtensions.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Utilities\\Extensions\\ServiceExtensions.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Api\\Utilities\\Extensions\\ServiceExtensions.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwEQAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:12:33.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Api\\appsettings.json",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\appsettings.json",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T05:25:13.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AllEnum.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Contracts\\Constants\\Enums\\AllEnum.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Contracts\\Constants\\Enums\\AllEnum.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Contracts\\Constants\\Enums\\AllEnum.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Contracts\\Constants\\Enums\\AllEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:52:42.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProvisionTenantsCommand.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\ProvisionTenantsCommand.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\ProvisionTenantsCommand.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\ProvisionTenantsCommand.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\ProvisionTenantsCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:01:19.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MasterDbContext.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\MasterDbContext.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\MasterDbContext.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\MasterDbContext.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\MasterDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:55:37.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Api\\Program.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Program.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Api\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAADwvyMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:12:10.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TenantProvisioningService.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantProvisioningService.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantProvisioningService.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantProvisioningService.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantProvisioningService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwC8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:19:32.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Api\\Controllers\\BaseController.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Api\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Api\\Controllers\\BaseController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:25:35.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TenantService.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantService.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantService.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantService.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Infrastructure\\Services\\TenantService\\TenantService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:19:49.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:55:38.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TenantProvisioningBackgroundService.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioningBackgroundService.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioningBackgroundService.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioningBackgroundService.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Infrastructure\\Persistence\\Configurations\\DbContexts\\Master\\BackgroundServices\\TenantProvisioningBackgroundService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:13:52.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateUserCommand.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\UpdateUserCommand.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\UpdateUserCommand.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\UpdateUserCommand.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\UpdateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:01:42.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\DeleteUserCommand.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\DeleteUserCommand.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\DeleteUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:01:41.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\Users\\Commands\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:01:39.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateTenantCommand.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\CreateTenantCommand.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\CreateTenantCommand.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\CreateTenantCommand.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Commands\\CreateTenantCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T10:01:18.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TenantQueryHandlers.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Queries\\TenantQueryHandlers.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Queries\\TenantQueryHandlers.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Queries\\TenantQueryHandlers.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Handlers\\Queries\\TenantQueryHandlers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:57:57.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetAllTenantsQuery.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetAllTenantsQuery.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetAllTenantsQuery.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetAllTenantsQuery.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetAllTenantsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:53:04.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetTenantByIdQuery.cs",
+              "DocumentMoniker": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetTenantByIdQuery.cs",
+              "RelativeDocumentMoniker": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetTenantByIdQuery.cs",
+              "ToolTip": "D:\\Work\\BIM\\Projects\\synapta\\bim.synapta.ehr.api\\Bim.Synapta.Ehr.Api\\Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetTenantByIdQuery.cs",
+              "RelativeToolTip": "Bim.Synapta.Ehr.Application\\Features\\TenantService\\Queries\\GetTenantByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T09:52:00.613Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d562c6a0-d2fe-4c19-a8b3-e5cbc09bf375}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

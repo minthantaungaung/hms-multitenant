@@ -1,0 +1,12 @@
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\Bim.Synapta.Ehr.Contracts.csproj.AssemblyReference.cache
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\Bim.Synapta.Ehr.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\Bim.Synapta.Ehr.Contracts.AssemblyInfoInputs.cache
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\Bim.Synapta.Ehr.Contracts.AssemblyInfo.cs
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\Bim.Synapta.Ehr.Contracts.csproj.CoreCompileInputs.cache
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\bin\Debug\net10.0\Bim.Synapta.Ehr.Contracts.deps.json
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\bin\Debug\net10.0\Bim.Synapta.Ehr.Contracts.dll
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\bin\Debug\net10.0\Bim.Synapta.Ehr.Contracts.pdb
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\Bim.Synapta.Ehr.Contracts.dll
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\refint\Bim.Synapta.Ehr.Contracts.dll
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\Bim.Synapta.Ehr.Contracts.pdb
+D:\Work\BIM\Projects\synapta\bim.synapta.ehr.api\Bim.Synapta.Ehr.Api\Bim.Synapta.Ehr.Contracts\obj\Debug\net10.0\ref\Bim.Synapta.Ehr.Contracts.dll
